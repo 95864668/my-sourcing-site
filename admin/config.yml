@@ -1,0 +1,503 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: images
+public_folder: /images
+
+collections:
+  - name: site
+    label: "网站内容"
+    files:
+      - name: content
+        label: "双语文案与联系方式"
+        file: content/site.json
+        fields:
+          - name: shared
+            label: "联系方式与品牌（双语共用）"
+            widget: object
+            fields:
+              - name: brand_sub
+                label: "品牌副标题（如 Sourcing Agent）"
+                widget: string
+              - name: brand_top
+                label: "品牌主名（如 Luxe）"
+                widget: string
+              - name: email
+                label: "联系邮箱"
+                widget: string
+              - name: phone
+                label: "WhatsApp / 微信 / 电话"
+                widget: string
+          - name: en
+            label: "English 英文文案"
+            widget: object
+            collapsed: true
+            fields:
+              - name: after_tour
+                label: "通用-考察结束后"
+                widget: string
+              - name: book_now
+                label: "步骤1-预约按钮"
+                widget: string
+              - name: c_addr
+                label: "底部-地址字样"
+                widget: string
+              - name: c_addr_v
+                label: "底部-地址内容"
+                widget: string
+              - name: c_email
+                label: "底部-邮箱字样"
+                widget: string
+              - name: c_wa
+                label: "底部-电话字样"
+                widget: string
+              - name: cta_desc
+                label: "底部-说明"
+                widget: text
+              - name: cta_title
+                label: "底部-大标题"
+                widget: string
+              - name: during_tour
+                label: "通用-考察期间"
+                widget: string
+              - name: f_email
+                label: "表单-邮箱"
+                widget: string
+              - name: f_msg
+                label: "表单-需求"
+                widget: string
+              - name: f_msg_ph
+                label: "表单-需求占位提示"
+                widget: text
+              - name: f_name
+                label: "表单-姓名"
+                widget: string
+              - name: f_name_ph
+                label: "表单-姓名占位提示"
+                widget: string
+              - name: f_note
+                label: "表单-底部小字"
+                widget: string
+              - name: f_submit
+                label: "表单-提交按钮"
+                widget: string
+              - name: gallery_kicker
+                label: "图库-小标题"
+                widget: string
+              - name: gallery_title
+                label: "图库-大标题"
+                widget: string
+              - name: hero_cta
+                label: "首页-主按钮"
+                widget: string
+              - name: hero_desc
+                label: "首页-介绍段落"
+                widget: text
+              - name: hero_note
+                label: "首页-按钮旁小字"
+                widget: string
+              - name: hero_tag
+                label: "首页-顶部小标签"
+                widget: string
+              - name: hero_title_a
+                label: "首页-标题前段"
+                widget: string
+              - name: hero_title_b
+                label: "首页-标题金色中段"
+                widget: string
+              - name: hero_title_c
+                label: "首页-标题后段"
+                widget: string
+              - name: included
+                label: "通用-费用包含"
+                widget: string
+              - name: learn_more
+                label: "服务-了解更多"
+                widget: string
+              - name: nav_contact
+                label: "导航-联系"
+                widget: string
+              - name: nav_cta
+                label: "导航-报价按钮"
+                widget: string
+              - name: nav_gallery
+                label: "导航-图库"
+                widget: string
+              - name: nav_process
+                label: "导航-采购之旅"
+                widget: string
+              - name: nav_reviews
+                label: "导航-评价"
+                widget: string
+              - name: nav_services
+                label: "导航-服务"
+                widget: string
+              - name: process_kicker
+                label: "流程-小标题"
+                widget: string
+              - name: process_title
+                label: "流程-大标题"
+                widget: string
+              - name: r1_from
+                label: "评价1-身份地区"
+                widget: string
+              - name: r1_name
+                label: "评价1-姓名"
+                widget: string
+              - name: r1_text
+                label: "评价1-内容"
+                widget: text
+              - name: r2_from
+                label: "评价2-身份地区"
+                widget: string
+              - name: r2_name
+                label: "评价2-姓名"
+                widget: string
+              - name: r2_text
+                label: "评价2-内容"
+                widget: text
+              - name: r3_from
+                label: "评价3-身份地区"
+                widget: string
+              - name: r3_name
+                label: "评价3-姓名"
+                widget: string
+              - name: r3_text
+                label: "评价3-内容"
+                widget: text
+              - name: r4_from
+                label: "评价4-身份地区"
+                widget: string
+              - name: r4_name
+                label: "评价4-姓名"
+                widget: string
+              - name: r4_text
+                label: "评价4-内容"
+                widget: text
+              - name: reviews_kicker
+                label: "评价-小标题"
+                widget: string
+              - name: reviews_sub
+                label: "评价-副标题说明"
+                widget: string
+              - name: reviews_title
+                label: "评价-大标题"
+                widget: string
+              - name: rights
+                label: "页脚-版权字样"
+                widget: string
+              - name: s1_desc
+                label: "服务1-描述"
+                widget: text
+              - name: s1_title
+                label: "服务1-标题"
+                widget: string
+              - name: s2_desc
+                label: "服务2-描述"
+                widget: text
+              - name: s2_title
+                label: "服务2-标题"
+                widget: string
+              - name: s3_desc
+                label: "服务3-描述"
+                widget: text
+              - name: s3_title
+                label: "服务3-标题"
+                widget: string
+              - name: services_kicker
+                label: "服务-小标题"
+                widget: string
+              - name: services_title
+                label: "服务-大标题"
+                widget: string
+              - name: shipping_cost
+                label: "通用-运费"
+                widget: string
+              - name: stat1
+                label: "数据1-说明"
+                widget: string
+              - name: stat2
+                label: "数据2-说明"
+                widget: string
+              - name: stat3
+                label: "数据3-说明"
+                widget: string
+              - name: stat4
+                label: "数据4-说明"
+                widget: string
+              - name: step
+                label: "流程-步骤字样"
+                widget: string
+              - name: step1_cost
+                label: "步骤1-价格"
+                widget: string
+              - name: step1_do
+                label: "步骤1-服务内容"
+                widget: text
+              - name: step1_inc
+                label: "步骤1-包含内容"
+                widget: text
+              - name: step1_title
+                label: "步骤1-标题"
+                widget: string
+              - name: step2_a
+                label: "步骤2-考察期间内容"
+                widget: text
+              - name: step2_b
+                label: "步骤2-考察后内容"
+                widget: text
+              - name: step2_title
+                label: "步骤2-标题"
+                widget: string
+              - name: step3_fee
+                label: "步骤3-服务费"
+                widget: string
+              - name: step3_inc
+                label: "步骤3-包含内容"
+                widget: text
+              - name: step3_ship
+                label: "步骤3-运费说明"
+                widget: text
+              - name: step3_title
+                label: "步骤3-标题"
+                widget: string
+              - name: what_we_do
+                label: "通用-我们做什么"
+                widget: string
+          - name: zh
+            label: "中文文案"
+            widget: object
+            collapsed: true
+            fields:
+              - name: after_tour
+                label: "通用-考察结束后"
+                widget: string
+              - name: book_now
+                label: "步骤1-预约按钮"
+                widget: string
+              - name: c_addr
+                label: "底部-地址字样"
+                widget: string
+              - name: c_addr_v
+                label: "底部-地址内容"
+                widget: string
+              - name: c_email
+                label: "底部-邮箱字样"
+                widget: string
+              - name: c_wa
+                label: "底部-电话字样"
+                widget: string
+              - name: cta_desc
+                label: "底部-说明"
+                widget: text
+              - name: cta_title
+                label: "底部-大标题"
+                widget: string
+              - name: during_tour
+                label: "通用-考察期间"
+                widget: string
+              - name: f_email
+                label: "表单-邮箱"
+                widget: string
+              - name: f_msg
+                label: "表单-需求"
+                widget: string
+              - name: f_msg_ph
+                label: "表单-需求占位提示"
+                widget: text
+              - name: f_name
+                label: "表单-姓名"
+                widget: string
+              - name: f_name_ph
+                label: "表单-姓名占位提示"
+                widget: string
+              - name: f_note
+                label: "表单-底部小字"
+                widget: string
+              - name: f_submit
+                label: "表单-提交按钮"
+                widget: string
+              - name: gallery_kicker
+                label: "图库-小标题"
+                widget: string
+              - name: gallery_title
+                label: "图库-大标题"
+                widget: string
+              - name: hero_cta
+                label: "首页-主按钮"
+                widget: string
+              - name: hero_desc
+                label: "首页-介绍段落"
+                widget: text
+              - name: hero_note
+                label: "首页-按钮旁小字"
+                widget: string
+              - name: hero_tag
+                label: "首页-顶部小标签"
+                widget: string
+              - name: hero_title_a
+                label: "首页-标题前段"
+                widget: string
+              - name: hero_title_b
+                label: "首页-标题金色中段"
+                widget: string
+              - name: hero_title_c
+                label: "首页-标题后段"
+                widget: string
+              - name: included
+                label: "通用-费用包含"
+                widget: string
+              - name: learn_more
+                label: "服务-了解更多"
+                widget: string
+              - name: nav_contact
+                label: "导航-联系"
+                widget: string
+              - name: nav_cta
+                label: "导航-报价按钮"
+                widget: string
+              - name: nav_gallery
+                label: "导航-图库"
+                widget: string
+              - name: nav_process
+                label: "导航-采购之旅"
+                widget: string
+              - name: nav_reviews
+                label: "导航-评价"
+                widget: string
+              - name: nav_services
+                label: "导航-服务"
+                widget: string
+              - name: process_kicker
+                label: "流程-小标题"
+                widget: string
+              - name: process_title
+                label: "流程-大标题"
+                widget: string
+              - name: r1_from
+                label: "评价1-身份地区"
+                widget: string
+              - name: r1_name
+                label: "评价1-姓名"
+                widget: string
+              - name: r1_text
+                label: "评价1-内容"
+                widget: text
+              - name: r2_from
+                label: "评价2-身份地区"
+                widget: string
+              - name: r2_name
+                label: "评价2-姓名"
+                widget: string
+              - name: r2_text
+                label: "评价2-内容"
+                widget: text
+              - name: r3_from
+                label: "评价3-身份地区"
+                widget: string
+              - name: r3_name
+                label: "评价3-姓名"
+                widget: string
+              - name: r3_text
+                label: "评价3-内容"
+                widget: text
+              - name: r4_from
+                label: "评价4-身份地区"
+                widget: string
+              - name: r4_name
+                label: "评价4-姓名"
+                widget: string
+              - name: r4_text
+                label: "评价4-内容"
+                widget: text
+              - name: reviews_kicker
+                label: "评价-小标题"
+                widget: string
+              - name: reviews_sub
+                label: "评价-副标题说明"
+                widget: string
+              - name: reviews_title
+                label: "评价-大标题"
+                widget: string
+              - name: rights
+                label: "页脚-版权字样"
+                widget: string
+              - name: s1_desc
+                label: "服务1-描述"
+                widget: text
+              - name: s1_title
+                label: "服务1-标题"
+                widget: string
+              - name: s2_desc
+                label: "服务2-描述"
+                widget: text
+              - name: s2_title
+                label: "服务2-标题"
+                widget: string
+              - name: s3_desc
+                label: "服务3-描述"
+                widget: text
+              - name: s3_title
+                label: "服务3-标题"
+                widget: string
+              - name: services_kicker
+                label: "服务-小标题"
+                widget: string
+              - name: services_title
+                label: "服务-大标题"
+                widget: string
+              - name: shipping_cost
+                label: "通用-运费"
+                widget: string
+              - name: stat1
+                label: "数据1-说明"
+                widget: string
+              - name: stat2
+                label: "数据2-说明"
+                widget: string
+              - name: stat3
+                label: "数据3-说明"
+                widget: string
+              - name: stat4
+                label: "数据4-说明"
+                widget: string
+              - name: step
+                label: "流程-步骤字样"
+                widget: string
+              - name: step1_cost
+                label: "步骤1-价格"
+                widget: string
+              - name: step1_do
+                label: "步骤1-服务内容"
+                widget: text
+              - name: step1_inc
+                label: "步骤1-包含内容"
+                widget: text
+              - name: step1_title
+                label: "步骤1-标题"
+                widget: string
+              - name: step2_a
+                label: "步骤2-考察期间内容"
+                widget: text
+              - name: step2_b
+                label: "步骤2-考察后内容"
+                widget: text
+              - name: step2_title
+                label: "步骤2-标题"
+                widget: string
+              - name: step3_fee
+                label: "步骤3-服务费"
+                widget: string
+              - name: step3_inc
+                label: "步骤3-包含内容"
+                widget: text
+              - name: step3_ship
+                label: "步骤3-运费说明"
+                widget: text
+              - name: step3_title
+                label: "步骤3-标题"
+                widget: string
+              - name: what_we_do
+                label: "通用-我们做什么"
+                widget: string
